@@ -1,4 +1,4 @@
-Linux下使用 **netfilter** 框架进行网络过滤，需要使用 **nf_register_hook** 函数向内核注册过滤回调，**nf_register_hook** 函数定义如下:  
+**linux** 下使用 **netfilter** 框架进行网络过滤，需要使用 **nf_register_hook** 函数向内核注册过滤回调，**nf_register_hook** 函数定义如下:  
 ```c
 int nf_register_hook(struct nf_hook_ops *reg)
 ```
