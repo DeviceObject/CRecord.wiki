@@ -1,8 +1,8 @@
-Linux下使用**netfilter**框架进行网络过滤，需要使用**nf_register_hook**函数向内核注册过滤回调，**nf_register_hook**函数定义如下:  
+Linux下使用 **netfilter** 框架进行网络过滤，需要使用 **nf_register_hook** 函数向内核注册过滤回调，**nf_register_hook** 函数定义如下:  
 ```c
 int nf_register_hook(struct nf_hook_ops *reg)
 ```
-**nf_register_hook**函数主要是通过填充**nf_hook_ops**结构体向内核注册过滤函数，**nf_hook_ops**结构体定义如下：  
+**nf_register_hook** 函数主要是通过填充 **nf_hook_ops** 结构体向内核注册过滤函数，**nf_hook_ops** 结构体定义如下：  
 ```c
 struct nf_hook_ops
 {
@@ -108,10 +108,10 @@ MODULE_LICENSE("GPL");
 ```
 关于过滤回调函数的返回值：  
 
-NF_DROP //丢弃该数据包,一般可用作过滤手段
-NF_ACCEPT //接受该数据包  
-NF_QUEUE //用户队列中排队,将内核的数据包发送给用户态时会用到  
-NF_REPEAT //重新调用该Hook函数  
+**NF_DROP** //丢弃该数据包,一般可用作过滤手段
+**NF_ACCEPT** //接受该数据包  
+**NF_QUEUE** //用户队列中排队,将内核的数据包发送给用户态时会用到  
+**NF_REPEAT** //重新调用该Hook函数  
 **makefile**  
 ```make
 ifneq ($(KERNELRELEASE),)
