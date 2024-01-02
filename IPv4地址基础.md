@@ -70,7 +70,7 @@ uint32_t ntohl(uint32_t netlong);
 //net to host short
 uint16_t ntohs(uint16_t netshort);
 ```
-### 检查字节序  
+### 获取字节序  
 ```c
 typedef enum _ENDIAN_TYPE
 {
