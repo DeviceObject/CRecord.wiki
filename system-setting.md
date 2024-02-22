@@ -6,4 +6,9 @@
 ### win11恢复经典右键菜单  
 `reg add "HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32" /f`  
 `taskkill /F /IM explorer.exe`  
-`explorer.exe`  
+`explorer.exe` 
+
+### 禁止自动转换换行符  
+`git config --global core.autocrlf false`  
+`git config --global core.saftcrlf true`  
+
