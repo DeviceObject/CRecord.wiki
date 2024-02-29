@@ -12,3 +12,8 @@
 `git config --global core.autocrlf false`  
 `git config --global core.saftcrlf true`  
 
+### git server certificate verification failed. CAfile: none CRLfile: none
+`git config --global http.sslverify false`  
+`git config --global https.sslverify false`  
+
+
