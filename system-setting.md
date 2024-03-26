@@ -16,4 +16,8 @@
 `git config --global http.sslverify false`  
 `git config --global https.sslverify false`  
 
+### VS2015激活密钥
+专业版：`HMGNV-WCYXV-X7G9W-YCX63-B98R2`  
+企业版：`HM6NR-QXX7C-DFW2Y-8B82K-WTYJV`  
+
 
