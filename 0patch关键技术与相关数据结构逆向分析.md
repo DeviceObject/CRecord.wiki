@@ -253,7 +253,7 @@ typedef struct _PATCHLET_INFO
 原始代码  
 ![origal_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/origal_code.png)  
 挂钩以后  
-![hooked_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/hooked_code.png)  
+![hooked_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/hooked_code.png)
 跳转代码  
 ![InlineHook2](https://github.com/DeviceObject/CRecord/blob/develop/0patch/InlineHook2.png)  
 ![InlineHook3](https://github.com/DeviceObject/CRecord/blob/develop/0patch/InlineHook3.png) 
