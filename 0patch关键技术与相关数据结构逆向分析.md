@@ -253,7 +253,7 @@ typedef struct _PATCHLET_INFO
 原始代码  
 ![origal_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/origal_code.png)  
 挂钩以后  
-![hooked_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/hooked_code.png)
+![hooked_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/hooked_code.png)  
 跳转代码  
 ![InlineHook2](https://github.com/DeviceObject/CRecord/blob/develop/0patch/InlineHook2.png)  
 ![InlineHook3](https://github.com/DeviceObject/CRecord/blob/develop/0patch/InlineHook3.png) 
@@ -261,7 +261,7 @@ typedef struct _PATCHLET_INFO
 原始代码  
 ![pre_hook](https://github.com/DeviceObject/CRecord/blob/develop/0patch/pre_hook.png)  
 挂钩以后  
-![post_hook](https://github.com/DeviceObject/CRecord/blob/develop/0patch/post_hook.png) 
+![post_hook](https://github.com/DeviceObject/CRecord/blob/develop/0patch/post_hook.png)  
 跳转代码  
 ![jmp_code](https://github.com/DeviceObject/CRecord/blob/develop/0patch/jmp_code.png)  
 #### 内联挂钩实现  
